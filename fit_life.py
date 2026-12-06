@@ -1,8 +1,7 @@
 user_name = input("Приветствую, Как тебя зовут? ")
 user_age = int(input("Привет " + user_name + ", сколько тебе лет? "))
 user_weight = float(input("Твой вес в килограммах (например: 99.1)? "))
-user_height = float(input("Сколько у тебя рост в метрах"
-    " (например: 1.91)? "))
+user_height = float(input("Сколько у тебя рост в метрах (например: 1.91)? "))
 WATER_PER_KG = 30
 litre = 1000
 bmi = user_weight / (user_height ** 2)
